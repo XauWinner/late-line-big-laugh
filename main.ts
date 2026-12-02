@@ -1,6 +1,7 @@
 // Late Line, Big Laugh — make.fun entry (program/v1, node22).
 // Writes one fixed line excusing a late arrival to /output/entry.txt.
 // Deterministic: one string literal, no randomness, clock, network or input.
+// Gate: /output/entry.txt must be 1-140 UTF-8 chars; this line is 80.
 import { mkdirSync, writeFileSync, readFileSync, renameSync, existsSync } from "node:fs";
 
 const LINE =
